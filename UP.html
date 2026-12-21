@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UP <title>UP Digital Seva Portal | उत्तर प्रदेश सरकारी सेवाएँ</title>
+<meta name="description" content="UP Digital Seva Portal पर उत्तर प्रदेश की सरकारी सेवाएँ, योजनाएँ, प्रमाण पत्र और आधिकारिक वेबसाइटों की जानकारी प्राप्त करें।">
+
+<meta name="keywords" content="UP Digital Seva Portal, UP Sarkari Services, Uttar Pradesh Government Services">
+
+<meta name="author" content="UP Digital Seva Portal">
+
+<meta property="og:site_name" content="UP Digital Seva Portal">
+<meta property="og:title" content="UP Digital Seva Portal">
+<meta property="og:description" content="उत्तर प्रदेश की सभी महत्वपूर्ण सरकारी सेवाएँ एक ही जगह।">
+<link rel="stylesheet" href="up.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        <i class="fa-solid fa-landmark"></i>
+        UP Digital Seva
+    </div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#services">Services</a>
+        <a href="#schemes">Yojana</a>
+        <a href="#about">About</a>
+    </nav>
+
+<div class="top-clock">
+    <div class="clock-time">
+        <i class="fa-regular fa-clock"></i>
+        <span id="liveTime">00:00:00</span>
+    </div>
+
+    <div class="clock-date">
+        <span id="liveDate">Loading...</span>
+    </div>
+</div>
+
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="tag">UTTAR PRADESH DIGITAL SERVICES</span>
+        <h1>उत्तर प्रदेश डिजिटल सेवा पोर्टल</h1>
+        <p>उत्तर प्रदेश की सरकारी सेवाएं और योजनाएं एक ही स्थान पर।</p>
+
+        <div class="search">
+            <input type="text" id="searchInput"
+            placeholder="अपनी सेवा खोजें...">
+            <button onclick="searchServices()">
+                <i class="fa fa-search"></i> Search
+            </button>
+        </div>
+    </div>
+
+
+</section>
+
+<section class="services" id="services">
+    <div class="section-heading">
+        <span>OUR SERVICES</span>
+        <h2>उत्तर प्रदेश सरकारी सेवाएं</h2>
+        <p>अपनी जरूरत के अनुसार सेवा चुनें</p>
+    </div>
+
+    <div class="service-container" id="serviceContainer">
+
+        <a class="service-card" href="https://edistrict.up.gov.in/edistrictup/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-id-card"></i><h3>eDistrict</h3><p>ई-डिस्ट्रिक्ट</p></a>
+
+        <a class="service-card" href="https://edistrict.up.gov.in/edistrict/login/login.aspx?Xpr$lgnp=LyrwwZJ1gxGiEJfwfqAsWfnkHNxBD6qT/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-id-card"></i><h3>eDistrict login</h3>ई-डिस्ट्रिक्ट</a>
+
+
+        <a class="service-card" href="https://cmkamal.up.gov.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-seedling"></i><h3>CM KAMAL Yojana</h3><P>सीएम कमल योजना </P></a>
+
+         <a class="service-card" href="https://uppcl.org/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-bolt"></i><h3>Electricity Department</h3><P>बिजली विभाग</P></a>
+
+        <a class="service-card" href="https://sspy-up.gov.in/oap/public_new/UserRegistrationForm.aspx?Scheme=OldAgePension"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-person-cane"></i><h3>Old Age Pension</h3><p>वृद्धावस्था पेंशन</p></a>
+
+        <a class="service-card" href="https://sspy-up.gov.in/oap/public_new/UserRegistrationForm.aspx?Scheme=WidowPension"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-person-cane"></i><h3>WidowPension</h3><p>निराश्रित महिला पेंशन</p></a>
+
+        <a class="service-card" href="https://sspy-up.gov.in/oap/public_new/UserRegistrationForm.aspx?Scheme=HandicapPension"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-wheelchair"></i><h3>Divyang Pension</h3><p>दिव्यांग पेंशन</p></a>
+
+
+        <a class="service-card" href="https://familyid.up.gov.in/"target="_blank"rel="noopener noreferrer">
+       <i class="fa-solid fa-people-roof"></i><h3>UP Family ID</h3><P>फॅमिली आई.डी</P></a>
+
+       <a class="service-card" href="https://fcs.up.gov.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-basket-shopping"></i><h3>UP Ration card</h3><P>खाद्य एवं रसद</P></a>
+
+         <a class="service-card" href="https://digishakti.up.gov.in/" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-laptop"></i><h3>DigiShakti Portal</h3><p>डिजीशक्ति पोर्टल</p></a>
+
+
+        <a class="service-card"href="https://swavlambancard.gov.in/"target="_blank"rel="noopener noreferrer">
+        <i class="fa-solid fa-id-card"></i><h3>Swavlamban Card</h3><P>दिव्यांग पहचान पत्र</P></a>
+
+        
+          <a class="service-card" href="https://uplabour.gov.in/"target="_blank" rel="noopener noreferrer">
+         <i class="fa fa-helmet-safety"></i><h3>Labour Department</h3><P>श्रम विभाग</P></a>
+
+        <a class="service-card" href="https://upsrtc.up.gov.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-bus"></i><h3>UP Transport</h3><P>उत्तर प्रदेश परिवह </P></a>
+
+        <a class="service-card" href="https://upforest.gov.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-tree"></i><h3>Forest Department</h3><p>वन विभाग</p></a>
+
+         <a class="service-card" href="https://ceouttarpradesh.nic.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-vote-yea"></i><h3>Election Department</h3><p>निर्वाचन विभाग</p></a>
+
+        <a class="service-card" href="https://scholarship.up.gov.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-graduation-cap"></i><h3>scholarship</h3><p>छात्रवृत्ति</p></a>
+
+        <a class="service-card" href="https://upbhulekh.gov.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-file-invoice"></i><h3>UP Bhulekh</h3><p>भूलेख</p></a>
+
+        <a class="service-card" href="https://mksy.up.gov.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-child"></i><h3>Kanya Sumangala Yojana</h3><p>कन्या सुमंगला</p></a>
+
+         <a class="service-card" href="https://upbhunaksha.gov.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-map-location-dot"></i><h3>Land Map</h3><p>भू-नक्शा</p></a>
+
+       <a class="service-card" href="https://bor.up.gov.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-building"></i><h3>Board of Revenue</h3><p>राजस्व परिषद</p></a>
+
+         <a class="service-card" href="https://vaad.up.nic.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-scale-balanced"></i><h3>Revenue Court</h3><p>राजस्व न्यायालय</p></a>
+
+        <a class="service-card" href="https://upagripardarshi.gov.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-tractor"></i><h3>Agriculture Department</h3><p>कृषि विभाग</p></a>
+         
+        <a class="service-card" href="https://uppolice.gov.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-shield-halved"></i><h3>Uttar Pradesh Police</h3><p>उत्तर प्रदेश पुलिस </p></a>
+
+        <a class="service-card" href="https://jansunwai.up.nic.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-comments"></i><h3>UP jansunwai</h3><p>जनसुनवाई</p></a>
+
+        <a class="service-card" href="https://jansunwai.up.nic.in/ComplaintTracker"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-phone"></i><h3>Complaint Status</h3><p>शिकायत की स्थिति</p></a>
+
+        <a class="service-card" href="https://sewayojan.up.nic.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-briefcase"></i><h3>Employment Exchange</h3><p>सेवायोजन,रोजगार</p></a>
+
+         <a class="service-card" href="https://e-nagarsewaup.gov.in/onlinepay/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-city"></i><h3>E-Nagar Sewa</h3><p>ई-नगर सेवा</p></a>
+
+        <a class="service-card" href="https://up.gov.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-sitemap"></i><h3>Government Orders (GO)</h3><p>सरकारी आदेश</p></a>
+
+         <a class="service-card" href="https://upcmo.up.nic.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-landmark"></i><h3>Chief Minister's Office (CMO)</h3><p></p></a>
+
+        <a class="service-card" href="https://etender.up.nic.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-file-contract"></i><h3>E-Tender (Electronic Tendering)</h3><p>ई-टेंडर</p></a>
+
+        <a class="service-card" href="https://uptourism.gov.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-camera"></i><h3> UP Tourism</h3><p>पर्यटन</p></a>
+
+         <a class="service-card" href="https://upsssc.gov.in/"target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-user-tie"></i><h3>UPSSSC Recruitment</h3><P>UPSSSC भर्ती</P></a>
+
+ 
+       <a class="service-card" href="https://sewamitra.up.gov.in/" target="_blank" rel="noopener noreferrer">
+       <i class="fa-solid fa-handshake"></i><h3>Sewa Mitra</h3><p>सेवा मित्र</p></a>
+        
+       <a class="service-card" href="https://upcane.gov.in/" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-wheat-awn"></i><h3>Cane Department</h3><p>गन्ना विभाग</p></a>
+
+        <a class="service-card" href="https://animalhusb.upsdc.gov.in/" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-cow"></i><h3>Animal Husbandry</h3><p>पशुपालन विभाग</p></a>
+
+       <a class="service-card" href="https://upldb.up.gov.in/" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-paw"></i><h3>Livestock Development</h3><p>पशुधन विकास विभाग</p></a>
+
+        <a class="service-card" href="https://upmandiparishad.upsdc.gov.in/" target="_blank" rel="noopener noreferrer">
+       <i class="fa-solid fa-store"></i><h3>Mandi Parishad</h3><p>मंडी परिषद</p></a>
+
+       <a class="service-card" href="https://basiceducation.up.gov.in/" target="_blank" rel="noopener noreferrer">
+       <i class="fa-solid fa-school"></i><h3>Basic Education</h3><p>बेसिक शिक्षा विभाग</p></a>
+
+       <a class="service-card" href="https://uphed.gov.in/" target="_blank" rel="noopener noreferrer">
+      <i class="fa-solid fa-graduation-cap"></i><h3>Higher Education</h3><p>उच्च शिक्षा विभाग</p></a>
+
+     <a class="service-card" href="https://upculture.up.nic.in/hi" target="_blank" rel="noopener noreferrer">
+       <i class="fa-solid fa-landmark"></i><h3>Culture Department</h3><p>संस्कृति विभाग</p></a>
+
+       <a class="service-card" href="https://upsports.gov.in/" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-medal"></i><h3>Sports Department</h3><p>खेल विभाग</p></a>
+
+          <a class="service-card" href="https://upkvib.gov.in/en" target="_blank" rel="noopener noreferrer">
+         <i class="fa-solid fa-industry"></i><h3>Khadi Board</h3><p>खादी एवं ग्रामोद्योग बोर्ड</p></a>
+
+        <a class="service-card" href="https://epension.up.nic.in/" target="_blank" rel="noopener noreferrer">
+         <i class="fa-solid fa-helmet-safety"></i><h3>UP e-Pension</h3><p>उत्तर प्रदेश ई-पेंशन सेवा</p></a>
+
+       <a class="service-card" href="https://idup.gov.in/en" target="_blank" rel="noopener noreferrer">
+       <i class="fa-solid fa-water"></i><h3>Irrigation Department</h3><p>सिंचाई विभाग</p></a>
+
+          <a class="service-card" href="https://uppwd.gov.in/" target="_blank" rel="noopener noreferrer">
+         <i class="fa-solid fa-road"></i><h3>Public Works Department</h3><p>लोक निर्माण विभाग</p></a>
+
+       <a class="service-card" href="https://upforest.gov.in/" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-tree"></i><h3>Forest Department</h3><p>वन विभाग</p></a>
+  
+          <a class="service-card" href="https://fsdaup.gov.in/" target="_blank" rel="noopener noreferrer">
+      <i class="fa-solid fa-shield-halved"></i><h3>Food Safety Department</h3><p>खाद्य सुरक्षा विभाग</p></a>
+
+         <a class="service-card" href="https://up-health.in/" target="_blank" rel="noopener noreferrer">
+         <i class="fa-solid fa-hospital"></i><h3>Medical & Health</h3><p>चिकित्सा एवं स्वास्थ्य विभाग</p></a>
+
+       <a class="service-card" href="https://mahilakalyan.up.nic.in/" target="_blank" rel="noopener noreferrer">
+         <i class="fa-solid fa-person-dress"></i><h3>Women Welfare</h3><p>महिला कल्याण विभाग</p></a>
+
+     <a class="service-card" href="https://panchayatiraj.up.nic.in/" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-house-flag"></i><h3>Panchayati Raj</h3><p>पंचायती राज विभाग</p></a>
+
+      <a class="service-card" href="https://ruraldevp.up.gov.in/" target="_blank" rel="noopener noreferrer">
+       <i class="fa-solid fa-house-chimney"></i><h3>Rural Development</h3><p>ग्राम्य विकास विभाग</p></a>
+
+     <a class="service-card" href="https://awas.upsdc.gov.in/Home" target="_blank" rel="noopener noreferrer">
+         <i class="fa-solid fa-building"></i><h3>Housing Department</h3><p>आवास विभाग</p></a>
+
+       <a class="service-card" href="https://www.upneda.org.in/" target="_blank" rel="noopener noreferrer">
+     <i class="fa-solid fa-solar-panel"></i><h3>Energy Development</h3><p>ऊर्जा विकास विभाग</p></a>
+
+     <a class="service-card" href="https://koshvani.up.nic.in/" target="_blank" rel="noopener noreferrer">
+      <i class="fa-solid fa-coins"></i><h3>Finance Department</h3><p>वित्त विभाग</p></a>
+
+      <a class="service-card" href="https://sec.up.nic.in/" target="_blank" rel="noopener noreferrer">
+      <i class="fa-solid fa-vote-yea"></i><h3>State Election Commission</h3><p>राज्य निर्वाचन आयोग</p></a>
+
+       <a class="service-card" href="https://dcmsme.gov.in/Uttar_Pradesh.aspx" target="_blank" rel="noopener noreferrer">
+     <i class="fa-solid fa-business-time"></i><h3>MSME Department</h3><p>सूक्ष्म, लघु एवं मध्यम उद्यम विभाग</p></a>
+
+        <a class="service-card" href="https://upsdm.gov.in/" target="_blank" rel="noopener noreferrer">
+       <i class="fa-solid fa-user-graduate"></i><h3>Skill Development Mission</h3><p>कौशल विकास मिशन</p></a>
+
+      <a class="service-card" href="https://planning.up.nic.in/" target="_blank" rel="noopener noreferrer">
+     <i class="fa-solid fa-chart-pie"></i><h3>Planning Department</h3><p>नियोजन विभाग</p></a>
+
+       <a class="service-card" href="https://rtionline.up.gov.in/" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-file-circle-check"></i><h3>UP RTI Online</h3><p>सूचना का अधिकार</p></a>
+
+      <a class="service-card" href="https://fisheriesup.org/" target="_blank" rel="noopener noreferrer">
+      <i class="fa-solid fa-fish"></i><h3>Fisheries Department</h3><p>मत्स्य विभाग</p></a>
+
+
+
+
+
+    </div>
+    <p id="noResult" style="display:none;">कोई सेवा नहीं मिली।</p>
+</section>
+
+<section class="up-about">
+    <div class="up-about-container">
+
+
+        <div class="up-bottom-text">
+            <h3>हमारा उत्तर प्रदेश, हमारी पहचान ❤️</h3>
+            <p>एक बेहतर, डिजिटल और विकसित उत्तर प्रदेश की ओर।</p>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="about" id="about">
+    <h2>UP Digital Seva Portal</h2>
+    <p>यह एक स्वतंत्र सूचना पोर्टल है। हम उत्तर प्रदेश सरकार की आधिकारिक
+         वेबसाइट नहीं हैं। सभी सेवाओं के लिए संबंधित आधिकारिक पोर्टल पर जाएं।</p>
+</section>
+
+<footer>
+
+
+<div class="my-footer">
+
+    <div class="footer-credit">
+        © 2026 | Designed & Developed by Anuj Vishwakarma
+        | Web Developer & Tech Enthusiast.
+    </div>
+
+    <div class="footer-contact">
+        <h2>📞 Contact Us</h2>
+
+        <div class="contact-links">
+
+            <a href="https://wa.me/918429700101" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i>
+                WhatsApp +91 8429700101
+            </a>
+
+            <a href="mailto:anujgs2020@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+                anujgs2020@gmail.com
+            </a>
+
+            <a href="https://www.instagram.com/anuj.vish101/"
+               target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+                @anuj.vish101
+            </a>
+
+        </div>
+    </div>
+
+    <div class="footer-about">
+        <h2>About</h2>
+        <p>
+           Disclaimer: This is an independent information portal and is not 
+           an official website of the Uttar Pradesh Government. All services 
+           are provided through their respective official government websites.
+            
+        </p>
+    </div>
+
+</div>
+
+
+</footer>
+
+<script src="up.js"></script>
+</body>
+</html>
